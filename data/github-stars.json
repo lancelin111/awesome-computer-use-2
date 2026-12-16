@@ -1,361 +1,365 @@
 {
-  "updated_at": "2026-11-14T04:17:30Z",
+  "updated_at": "2026-12-16T17:54:07Z",
   "source": "GitHub REST API /repos/{owner}/{repo}: stargazers_count",
   "repositories": {
     "aaif-goose/goose": {
-      "stars": 56571,
+      "stars": 57755,
       "archived": false
     },
     "AFK-surf/Comma": {
-      "stars": 602,
+      "stars": 842,
       "archived": false
     },
     "agent-infra/sandbox": {
-      "stars": 6339,
+      "stars": 6457,
       "archived": false
     },
     "alchaincyf/huashu-mac-use": {
-      "stars": 344,
+      "stars": 353,
       "archived": false
     },
     "alibaba/page-agent": {
-      "stars": 29683,
+      "stars": 29795,
       "archived": false
     },
     "anomalyco/opencode": {
-      "stars": 226704,
+      "stars": 233549,
       "archived": false
     },
     "ansible/ansible": {
-      "stars": 71460,
+      "stars": 71756,
       "archived": false
     },
     "anthropics/claude-agent-sdk-python": {
-      "stars": 8541,
+      "stars": 8800,
       "archived": false
     },
     "anthropics/claude-code": {
-      "stars": 155588,
+      "stars": 159475,
       "archived": false
     },
     "anthropics/claude-code-action": {
-      "stars": 9925,
+      "stars": 10347,
       "archived": false
     },
     "anthropics/claude-quickstarts": {
-      "stars": 20882,
+      "stars": 22715,
       "archived": false
     },
     "apache/guacamole-server": {
-      "stars": 4046,
+      "stars": 4081,
       "archived": false
     },
     "appium/appium": {
-      "stars": 22215,
+      "stars": 22343,
       "archived": false
     },
     "asweigart/pyautogui": {
-      "stars": 12755,
+      "stars": 12790,
       "archived": false
     },
     "AutoHotkey/AutoHotkey": {
-      "stars": 13472,
+      "stars": 13646,
       "archived": false
     },
     "browser-use/browser-use": {
-      "stars": 120966,
+      "stars": 123680,
       "archived": false
     },
     "browserbase/stagehand": {
-      "stars": 26041,
+      "stars": 26343,
       "archived": false
     },
     "browserless/browserless": {
-      "stars": 13927,
+      "stars": 14022,
       "archived": false
     },
     "browseros-ai/BrowserOS": {
-      "stars": 14341,
+      "stars": 14718,
       "archived": false
     },
     "bytedance/UI-TARS-desktop": {
-      "stars": 39600,
+      "stars": 39603,
       "archived": true
     },
     "chenhg5/cc-connect": {
-      "stars": 16351,
+      "stars": 16672,
       "archived": false
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "stars": 55572,
+      "stars": 63798,
       "archived": false
     },
     "citrolabs/ego-lite": {
-      "stars": 22803,
+      "stars": 28237,
       "archived": false
     },
     "cli/cli": {
-      "stars": 47005,
+      "stars": 47583,
       "archived": false
     },
     "cline/cline": {
-      "stars": 71601,
+      "stars": 72208,
       "archived": false
     },
     "ComputerUseAgent/AutoCua": {
-      "stars": 1209,
+      "stars": 2228,
       "archived": false
     },
     "CursorTouch/Windows-MCP": {
-      "stars": 11633,
+      "stars": 12989,
       "archived": false
     },
     "deepseek-ai/deepseek-harness": {
-      "stars": 280614,
+      "stars": 296007,
       "archived": false
     },
     "dockur/windows": {
-      "stars": 54191,
+      "stars": 54577,
       "archived": false
     },
     "dsh-cc/dsh-cc": {
-      "stars": 5,
+      "stars": 8,
       "archived": false
     },
     "e2b-dev/desktop": {
-      "stars": 1567,
+      "stars": 1588,
       "archived": false
     },
     "earendil-works/pi": {
-      "stars": 121894,
+      "stars": 127398,
       "archived": false
     },
     "farion1231/cc-switch": {
-      "stars": 154263,
+      "stars": 161840,
       "archived": false
     },
     "fatedier/frp": {
-      "stars": 110567,
+      "stars": 111173,
       "archived": false
     },
     "FFmpeg/FFmpeg": {
-      "stars": 67215,
+      "stars": 69628,
       "archived": false
     },
     "firecrawl/firecrawl": {
-      "stars": 201602,
+      "stars": 221029,
       "archived": false
     },
     "github/gh-aw": {
-      "stars": 5633,
+      "stars": 5842,
       "archived": false
     },
     "google-gemini/computer-use-preview": {
-      "stars": 3281,
+      "stars": 3338,
       "archived": false
     },
     "google-gemini/gemini-api-cli": {
-      "stars": 504,
+      "stars": 5209,
       "archived": false
     },
     "google-gemini/gemini-cli": {
-      "stars": 108822,
+      "stars": 110037,
       "archived": false
     },
     "googleworkspace/cli": {
-      "stars": 32307,
+      "stars": 32796,
       "archived": false
     },
     "govijr/terminal-mac": {
-      "stars": 2703,
+      "stars": 3119,
       "archived": false
     },
     "govijr/terminal-phone": {
-      "stars": 262,
+      "stars": 457,
       "archived": false
     },
     "Hammerspoon/hammerspoon": {
-      "stars": 16420,
+      "stars": 16567,
       "archived": false
     },
     "HKUDS/nanobot": {
-      "stars": 50069,
+      "stars": 50791,
       "archived": false
     },
     "iFurySt/open-computer-use": {
-      "stars": 2966,
+      "stars": 3277,
       "archived": false
     },
     "jgm/pandoc": {
-      "stars": 46928,
+      "stars": 47306,
       "archived": false
     },
     "jqlang/jq": {
-      "stars": 36124,
+      "stars": 36605,
+      "archived": false
+    },
+    "lancelin111/open-skydive": {
+      "stars": 0,
       "archived": false
     },
     "lightpanda-io/browser": {
-      "stars": 42023,
+      "stars": 43320,
       "archived": false
     },
     "manaflow-ai/cmux": {
-      "stars": 28792,
+      "stars": 29209,
       "archived": false
     },
     "max-sixty/worktrunk": {
-      "stars": 12515,
+      "stars": 13052,
       "archived": false
     },
     "microsoft/markitdown": {
-      "stars": 195270,
+      "stars": 202291,
       "archived": false
     },
     "microsoft/OmniParser": {
-      "stars": 25621,
+      "stars": 25684,
       "archived": false
     },
     "microsoft/playwright": {
-      "stars": 100121,
+      "stars": 102668,
       "archived": false
     },
     "microsoft/playwright-cli": {
-      "stars": 15186,
+      "stars": 16061,
       "archived": false
     },
     "microsoft/playwright-mcp": {
-      "stars": 39612,
+      "stars": 41124,
       "archived": false
     },
     "microsoft/UFO": {
-      "stars": 10207,
+      "stars": 10249,
       "archived": false
     },
     "mobile-dev-inc/Maestro": {
-      "stars": 16399,
+      "stars": 16750,
       "archived": false
     },
     "mobile-next/mobile-mcp": {
-      "stars": 10559,
+      "stars": 11391,
       "archived": false
     },
     "n8n-io/n8n": {
-      "stars": 210425,
+      "stars": 214345,
       "archived": false
     },
     "nanobrowser/nanobrowser": {
-      "stars": 14301,
+      "stars": 14582,
       "archived": false
     },
     "NousResearch/hermes-agent": {
-      "stars": 263249,
+      "stars": 273467,
       "archived": false
     },
     "obra/superpowers": {
-      "stars": 317290,
+      "stars": 339090,
       "archived": false
     },
     "open-gsd/gsd-core": {
-      "stars": 11518,
+      "stars": 12324,
       "archived": false
     },
     "openai/codex": {
-      "stars": 135206,
+      "stars": 138788,
       "archived": false
     },
     "openai/codex-action": {
-      "stars": 1303,
+      "stars": 1329,
       "archived": false
     },
     "openai/tart": {
-      "stars": 7892,
+      "stars": 8320,
       "archived": false
     },
     "openatx/uiautomator2": {
-      "stars": 8503,
+      "stars": 8587,
       "archived": false
     },
     "openclaw/gogcli": {
-      "stars": 8580,
+      "stars": 8662,
       "archived": false
     },
     "openclaw/mcporter": {
-      "stars": 5118,
+      "stars": 5171,
       "archived": false
     },
     "openclaw/openclaw": {
-      "stars": 394406,
+      "stars": 396305,
       "archived": false
     },
     "openclaw/Peekaboo": {
-      "stars": 5485,
+      "stars": 5633,
       "archived": false
     },
     "OpenHands/OpenHands": {
-      "stars": 93438,
+      "stars": 95682,
       "archived": false
     },
     "openinterpreter/openinterpreter": {
-      "stars": 68884,
+      "stars": 69087,
       "archived": false
     },
     "openssh/openssh-portable": {
-      "stars": 4105,
+      "stars": 4245,
       "archived": false
     },
     "ParadevAI/Paradev": {
-      "stars": 16295,
+      "stars": 17478,
       "archived": false
     },
     "PrefectHQ/prefect": {
-      "stars": 24155,
+      "stars": 24337,
       "archived": false
     },
     "puppeteer/puppeteer": {
-      "stars": 95834,
+      "stars": 95960,
       "archived": false
     },
     "QwenLM/qwen-code": {
-      "stars": 30126,
+      "stars": 31411,
       "archived": false
     },
     "rclone/rclone": {
-      "stars": 60999,
+      "stars": 61728,
       "archived": false
     },
     "router-for-me/CLIProxyAPI": {
-      "stars": 58507,
+      "stars": 60787,
       "archived": false
     },
     "rtk-ai/rtk": {
-      "stars": 86518,
+      "stars": 90101,
       "archived": false
     },
     "rustdesk/rustdesk": {
-      "stars": 129370,
+      "stars": 135784,
       "archived": false
     },
     "SeleniumHQ/selenium": {
-      "stars": 34587,
+      "stars": 34660,
       "archived": false
     },
     "ServiceNow/BrowserGym": {
-      "stars": 1436,
+      "stars": 1464,
       "archived": false
     },
     "shhivv/arc-cua": {
-      "stars": 326,
+      "stars": 330,
       "archived": false
     },
     "simular-ai/Agent-S": {
-      "stars": 12968,
+      "stars": 13219,
       "archived": false
     },
     "Skyvern-AI/skyvern": {
-      "stars": 23414,
+      "stars": 23697,
       "archived": false
     },
     "slopus/happy": {
-      "stars": 24634,
+      "stars": 25095,
       "archived": false
     },
     "snowan/dsh-claude-plugin": {
@@ -363,59 +367,59 @@
       "archived": false
     },
     "tailscale/tailscale": {
-      "stars": 39066,
+      "stars": 40926,
       "archived": false
     },
     "thedotmack/claude-mem": {
-      "stars": 116881,
+      "stars": 123119,
       "archived": false
     },
     "tiann/hapi": {
-      "stars": 5409,
+      "stars": 5633,
       "archived": false
     },
     "tmux/tmux": {
-      "stars": 50304,
+      "stars": 50924,
       "archived": false
     },
     "Tongyi-MAI/OpenGCUA": {
-      "stars": 602,
+      "stars": 647,
       "archived": false
     },
     "trycua/cua": {
-      "stars": 32311,
+      "stars": 36035,
       "archived": false
     },
     "vercel-labs/agent-browser": {
-      "stars": 50780,
+      "stars": 56391,
       "archived": false
     },
     "vercel-labs/agent-desktop": {
-      "stars": 23372,
+      "stars": 29131,
       "archived": false
     },
     "vercel-labs/ai-sdk-computer-use": {
-      "stars": 224,
+      "stars": 225,
       "archived": false
     },
     "vostride/agent-qa": {
-      "stars": 856,
+      "stars": 840,
       "archived": false
     },
     "web-infra-dev/midscene": {
-      "stars": 15610,
+      "stars": 15977,
       "archived": false
     },
     "windmill-labs/windmill": {
-      "stars": 18576,
+      "stars": 19124,
       "archived": false
     },
     "xlang-ai/OSWorld": {
-      "stars": 3259,
+      "stars": 3314,
       "archived": false
     },
     "yetone/magpie": {
-      "stars": 36182,
+      "stars": 49482,
       "archived": false
     },
     "yhlooo/dsh-bridges": {
@@ -423,15 +427,15 @@
       "archived": false
     },
     "Ylianst/MeshCentral": {
-      "stars": 7687,
+      "stars": 7921,
       "archived": false
     },
     "yt-dlp/yt-dlp": {
-      "stars": 207620,
+      "stars": 216017,
       "archived": false
     },
     "zai-org/Open-AutoGLM": {
-      "stars": 26590,
+      "stars": 26788,
       "archived": false
     }
   }
